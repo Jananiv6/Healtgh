@@ -1,0 +1,197 @@
+{
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "IBM Plex Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "sizes": {
+      "h1": "text-4xl md:text-5xl lg:text-6xl tracking-tight",
+      "h2": "text-3xl md:text-4xl tracking-tight",
+      "h3": "text-2xl md:text-3xl tracking-tight",
+      "body_lg": "text-lg leading-relaxed",
+      "body_base": "text-base leading-relaxed",
+      "caption": "text-sm text-muted-foreground"
+    },
+    "installation": "Import fonts via Google Fonts in index.css: @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=Manrope:wght@300;400;500;600;700&display=swap');"
+  },
+  "colors": {
+    "theme_strategy": "Archetype 1: Organic & Earthy (Trust, Growth, Calm) with a Clinical Twist",
+    "light": {
+      "background": "0 0% 98%",
+      "foreground": "155 40% 10%",
+      "card": "0 0% 100%",
+      "card_foreground": "155 40% 10%",
+      "popover": "0 0% 100%",
+      "popover_foreground": "155 40% 10%",
+      "primary": "175 84% 32%",
+      "primary_foreground": "0 0% 100%",
+      "secondary": "155 20% 94%",
+      "secondary_foreground": "175 84% 32%",
+      "muted": "155 20% 96%",
+      "muted_foreground": "155 10% 45%",
+      "accent": "24 95% 53%",
+      "accent_foreground": "0 0% 100%",
+      "destructive": "0 84.2% 60.2%",
+      "destructive_foreground": "0 0% 98%",
+      "border": "155 20% 90%",
+      "input": "155 20% 90%",
+      "ring": "175 84% 32%",
+      "chart_1": "175 84% 32%",
+      "chart_2": "24 95% 53%",
+      "chart_3": "155 40% 10%",
+      "chart_4": "43 74% 66%",
+      "chart_5": "27 87% 67%"
+    },
+    "dark": {
+      "background": "155 40% 5%",
+      "foreground": "155 10% 98%",
+      "card": "155 40% 7%",
+      "card_foreground": "155 10% 98%",
+      "popover": "155 40% 7%",
+      "popover_foreground": "155 10% 98%",
+      "primary": "175 60% 45%",
+      "primary_foreground": "0 0% 100%",
+      "secondary": "155 30% 15%",
+      "secondary_foreground": "155 10% 98%",
+      "muted": "155 30% 15%",
+      "muted_foreground": "155 10% 65%",
+      "accent": "24 95% 60%",
+      "accent_foreground": "0 0% 100%",
+      "destructive": "0 62.8% 30.6%",
+      "destructive_foreground": "0 0% 98%",
+      "border": "155 30% 18%",
+      "input": "155 30% 18%",
+      "ring": "175 60% 45%",
+      "chart_1": "175 60% 45%",
+      "chart_2": "24 95% 60%",
+      "chart_3": "155 10% 98%",
+      "chart_4": "280 65% 60%",
+      "chart_5": "340 75% 55%"
+    }
+  },
+  "visual_enhancers": {
+    "radius": "0.75rem",
+    "shadows": {
+      "soft": "0 4px 20px -2px rgba(0, 0, 0, 0.05)",
+      "hover": "0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1)"
+    },
+    "glassmorphism": {
+      "light": "bg-white/70 backdrop-blur-xl border border-white/40 shadow-sm",
+      "dark": "bg-black/60 backdrop-blur-xl border border-white/10 shadow-sm"
+    },
+    "gradients": {
+      "subtle_fade": "bg-gradient-to-b from-transparent to-background",
+      "active_border": "bg-gradient-to-r from-primary/50 via-primary to-primary/50"
+    }
+  },
+  "components": {
+    "buttons": {
+      "default": "rounded-full font-medium transition-all duration-300 hover:shadow-lg active:scale-95",
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80",
+      "ghost": "hover:bg-accent hover:text-accent-foreground"
+    },
+    "cards": {
+      "dashboard": "bg-card text-card-foreground rounded-xl border border-border shadow-sm hover:shadow-md transition-all duration-300",
+      "feature": "group relative overflow-hidden rounded-2xl border border-border bg-gradient-to-b from-card to-muted/20 p-8 hover:border-primary/50 transition-colors"
+    },
+    "inputs": {
+      "default": "rounded-lg border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    }
+  },
+  "grids": {
+    "dashboard": {
+      "name": "Control Room Grid (Mode B)",
+      "classes": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 or gap-6",
+      "rules": "Dense, data-heavy. Use col-span-2 or col-span-3 for main charts. Use col-span-1 for metrics."
+    },
+    "landing": {
+      "name": "Tetris Grid (Mode A)",
+      "classes": "grid grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8 md:gap-12",
+      "rules": "Asymmetrical. Hero: col-span-full md:col-span-8. Filler: col-span-2. Never fill 100% perfectly."
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "transitions": {
+      "default": { "type": "spring", "stiffness": 300, "damping": 30 },
+      "slow": { "duration": 0.5, "ease": "easeInOut" }
+    },
+    "variants": {
+      "fadeIn": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "exit": { "opacity": 0, "y": 20 }
+      },
+      "staggerContainer": {
+        "animate": { "transition": { "staggerChildren": 0.1 } }
+      }
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure 4.5:1 for normal text, 3:1 for large text.",
+    "focus_states": "Visible focus rings on all interactive elements. Use ring-2 ring-offset-2.",
+    "aria": "Use aria-label for icon-only buttons. Use role='status' for live updates.",
+    "reduced_motion": "Respect prefers-reduced-motion media query."
+  },
+  "media": {
+    "image_urls": {
+      "hero": [
+        {
+          "url": "https://images.unsplash.com/photo-1759503610767-4bb217fa45ed?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxoZWFsdGh5JTIwbGlmZXN0eWxlJTIwaGFwcHklMjBwZXJzb24lMjBvdXRkb29ycyUyMHdlbGxuZXNzfGVufDB8fHx8MTc2NjY2MjE0MHww&ixlib=rb-4.1.0&q=85",
+          "description": "Two women happily riding bicycles outdoors - Use for Landing Page Hero or Lifestyle Section",
+          "category": "lifestyle"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1590587478871-7ca2dc0f4210?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwyfHxoZWFsdGh5JTIwbGlmZXN0eWxlJTIwaGFwcHklMjBwZXJzb24lMjBvdXRkb29ycyUyMHdlbGxuZXNzfGVufDB8fHx8MTc2NjY2MjE0MHww&ixlib=rb-4.1.0&q=85",
+          "description": "Sport girl sitting on grass - Use for Wellness/Vitals Section",
+          "category": "lifestyle"
+        }
+      ],
+      "medical": [
+        {
+          "url": "https://images.unsplash.com/photo-1758691463606-1493d79cc577?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxkb2N0b3IlMjBwYXRpZW50JTIwY29uc3VsdGF0aW9uJTIwbW9kZXJuJTIwbWVkaWNhbCUyMG9mZmljZXxlbnwwfHx8fDE3NjY2NjIxMzh8MA&ixlib=rb-4.1.0&q=85",
+          "description": "Medic consulting patient online - Use for 'Connect with Doctors' or Telehealth features",
+          "category": "medical"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1758691462743-f9fc9e430d39?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHxkb2N0b3IlMjBwYXRpZW50JTIwY29uc3VsdGF0aW9uJTIwbW9kZXJuJTIwbWVkaWNhbCUyMG9mZmljZXxlbnwwfHx8fDE3NjY2NjIxMzh8MA&ixlib=rb-4.1.0&q=85",
+          "description": "Doctor consulting patient via video call - Use for Reports Sharing context",
+          "category": "medical"
+        }
+      ]
+    },
+    "icons": "Use lucide-react (default). For specialized medical icons, use @phosphor-icons/react if needed."
+  },
+  "3d_libraries": {
+    "charts": "Recharts (Standard for data). Customize colors to match theme palette.",
+    "interactive": "Framer Motion for layout transitions. No heavy 3D needed for this professional app."
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Update tailwind.config.js with the provided colors and radius.",
+    "2. FONTS: Add the Google Fonts import to index.css.",
+    "3. COMPONENTS: Customize Shadcn components (Card, Button, Input) in their respective files to match the 'visual_enhancers' styles.",
+    "4. LAYOUT: Build the Dashboard using the 'Control Room Grid' strategy. Ensure responsive behavior (mobile-first).",
+    "5. PAGES: Create Landing Page (Tetris Grid), Login/Register (Clean, centered card), Dashboard (Data dense), Reports (List/Grid view).",
+    "6. CHARTS: Implement Recharts for Vitals Tracking. Use the 'chart_1' to 'chart_5' colors.",
+    "7. THEME: Implement the Light/Dark mode toggle using the 'dark' class strategy.",
+    "8. IMAGES: Use the provided Unsplash URLs for placeholders. Do not use generic placeholders."
+  ],
+  "universal_guidelines": {
+    "anti_slop": "Avoid generic centered layouts. Create depth with z-index and shadows.",
+    "spacing": "Use 2-3x more spacing than typical. p-8 or p-12 for sections.",
+    "micro_interactions": "Every button needs a hover state. Every page needs an entrance animation.",
+    "no_ai_emojis": "Do not use 🤖 🧠 etc. Use professional icons.",
+    "data_testid": "Add data-testid to all interactive elements.",
+    "toasts": "Use sonner for notifications.",
+    "exports": "Named exports for components, default exports for pages."
+  }
+}
