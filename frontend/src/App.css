@@ -1,34 +1,108 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Health Wallet Custom Styles */
+
+/* Soft shadows */
+.shadow-soft {
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
+.shadow-hover {
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+/* Card hover effect */
+.card-hover {
+    @apply transition-all duration-300;
+}
+
+.card-hover:hover {
+    @apply shadow-hover transform -translate-y-1;
+}
+
+/* Button hover */
+.btn-hover {
+    @apply transition-all duration-300;
+}
+
+.btn-hover:hover {
+    @apply shadow-lg;
+}
+
+.btn-hover:active {
+    @apply scale-95;
+}
+
+/* Chart container */
+.chart-container {
+    @apply w-full h-64 md:h-80;
+}
+
+/* File upload zone */
+.upload-zone {
+    @apply border-2 border-dashed border-border rounded-xl p-8 text-center transition-all duration-300;
+}
+
+.upload-zone:hover {
+    @apply border-primary bg-primary/5;
+}
+
+.upload-zone.dragging {
+    @apply border-primary bg-primary/10 scale-[1.02];
+}
+
+/* Stat card */
+.stat-card {
+    @apply bg-card rounded-xl p-6 border border-border;
+}
+
+/* Navigation active state */
+.nav-link {
+    @apply px-4 py-2 rounded-lg text-muted-foreground transition-all duration-200;
+}
+
+.nav-link:hover {
+    @apply bg-muted text-foreground;
+}
+
+.nav-link.active {
+    @apply bg-primary text-primary-foreground;
+}
+
+/* Mobile nav */
+@media (max-width: 768px) {
+    .mobile-nav {
+        @apply fixed bottom-0 left-0 right-0 bg-card border-t border-border z-50;
     }
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+/* Report card */
+.report-card {
+    @apply bg-card rounded-xl border border-border overflow-hidden transition-all duration-300;
 }
 
-.App-link {
-    color: #61dafb;
+.report-card:hover {
+    @apply shadow-hover border-primary/30;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Badge styles */
+.vital-badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+/* Form styles */
+.form-input {
+    @apply w-full rounded-lg border border-input bg-background px-3 py-2 text-sm;
+    @apply ring-offset-background;
+    @apply placeholder:text-muted-foreground;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+    @apply disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+/* Loading spinner */
+.spinner {
+    @apply animate-spin rounded-full border-2 border-muted border-t-primary;
+}
+
+/* Toast override */
+[data-sonner-toast] {
+    font-family: 'IBM Plex Sans', sans-serif !important;
 }
