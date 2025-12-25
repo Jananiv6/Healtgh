@@ -1,92 +1,113 @@
 {
-  "timestamp": "2025-12-25T11:39:45.125926",
-  "total_tests": 12,
-  "passed_tests": 11,
-  "success_rate": 0.9166666666666666,
+  "timestamp": "2025-12-25T11:40:00.568061",
+  "total_tests": 15,
+  "passed_tests": 14,
+  "success_rate": 0.9333333333333333,
   "test_results": [
     {
       "test_name": "Login",
       "success": true,
       "endpoint": "POST /auth/login",
       "details": "Token received, User ID: 5c15bd5b-a6e4-4d18-af05-10061ecdb210",
-      "timestamp": "2025-12-25T11:39:44.633945"
+      "timestamp": "2025-12-25T11:39:59.944447"
     },
     {
       "test_name": "Get Current User",
       "success": true,
       "endpoint": "GET /auth/me",
       "details": "User: test@example.com",
-      "timestamp": "2025-12-25T11:39:44.674072"
+      "timestamp": "2025-12-25T11:40:00.023275"
     },
     {
       "test_name": "Dashboard Stats",
       "success": true,
       "endpoint": "GET /dashboard/stats",
       "details": "Reports: 0, Vitals: 0",
-      "timestamp": "2025-12-25T11:39:44.713768"
+      "timestamp": "2025-12-25T11:40:00.101547"
     },
     {
       "test_name": "Create Vital",
       "success": true,
       "endpoint": "POST /vitals",
-      "details": "Vital ID: 95a610aa-2be4-4885-8f35-a99873313397",
-      "timestamp": "2025-12-25T11:39:44.778734"
+      "details": "Vital ID: 629227cf-a621-446b-a3fb-dd94b9acd2b3",
+      "timestamp": "2025-12-25T11:40:00.138216"
     },
     {
       "test_name": "Get Vitals",
       "success": true,
       "endpoint": "GET /vitals",
       "details": "Found 1 vitals",
-      "timestamp": "2025-12-25T11:39:44.818486"
+      "timestamp": "2025-12-25T11:40:00.174589"
     },
     {
       "test_name": "Get Vital Types",
       "success": true,
       "endpoint": "GET /vitals/types",
       "details": "Types: ['Blood Pressure']",
-      "timestamp": "2025-12-25T11:39:44.895802"
+      "timestamp": "2025-12-25T11:40:00.211480"
     },
     {
       "test_name": "Delete Vital",
       "success": true,
-      "endpoint": "DELETE /vitals/95a610aa-2be4-4885-8f35-a99873313397",
-      "details": "Deleted vital 95a610aa-2be4-4885-8f35-a99873313397",
-      "timestamp": "2025-12-25T11:39:44.935904"
+      "endpoint": "DELETE /vitals/629227cf-a621-446b-a3fb-dd94b9acd2b3",
+      "details": "Deleted vital 629227cf-a621-446b-a3fb-dd94b9acd2b3",
+      "timestamp": "2025-12-25T11:40:00.250138"
     },
     {
       "test_name": "Get Reports",
       "success": true,
       "endpoint": "GET /reports",
       "details": "Found 0 reports",
-      "timestamp": "2025-12-25T11:39:44.976415"
+      "timestamp": "2025-12-25T11:40:00.287261"
     },
     {
       "test_name": "Get Report Types",
       "success": true,
       "endpoint": "GET /reports/types",
       "details": "Types: []",
-      "timestamp": "2025-12-25T11:39:45.012569"
+      "timestamp": "2025-12-25T11:40:00.323184"
     },
     {
       "test_name": "Upload Report",
-      "success": false,
+      "success": true,
       "endpoint": "POST /reports",
-      "details": "Failed: File type not allowed. Use PDF or images.",
-      "timestamp": "2025-12-25T11:39:45.051412"
+      "details": "Report ID: 46c3aa07-2193-4977-8ea7-a554cac0523f",
+      "timestamp": "2025-12-25T11:40:00.381490"
+    },
+    {
+      "test_name": "Get Report",
+      "success": true,
+      "endpoint": "GET /reports/46c3aa07-2193-4977-8ea7-a554cac0523f",
+      "details": "Retrieved report 46c3aa07-2193-4977-8ea7-a554cac0523f",
+      "timestamp": "2025-12-25T11:40:00.420012"
+    },
+    {
+      "test_name": "Create Share",
+      "success": false,
+      "endpoint": "POST /shares",
+      "details": "Failed (expected if user doesn't exist): User not found",
+      "timestamp": "2025-12-25T11:40:00.454805"
+    },
+    {
+      "test_name": "Delete Report",
+      "success": true,
+      "endpoint": "DELETE /reports/46c3aa07-2193-4977-8ea7-a554cac0523f",
+      "details": "Deleted report 46c3aa07-2193-4977-8ea7-a554cac0523f",
+      "timestamp": "2025-12-25T11:40:00.491651"
     },
     {
       "test_name": "Get My Shares",
       "success": true,
       "endpoint": "GET /shares/my-shares",
       "details": "Found 0 shares",
-      "timestamp": "2025-12-25T11:39:45.089660"
+      "timestamp": "2025-12-25T11:40:00.530636"
     },
     {
       "test_name": "Get Shared With Me",
       "success": true,
       "endpoint": "GET /shares/shared-with-me",
       "details": "Found 0 shared reports",
-      "timestamp": "2025-12-25T11:39:45.125653"
+      "timestamp": "2025-12-25T11:40:00.567789"
     }
   ]
 }
